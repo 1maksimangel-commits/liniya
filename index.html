@@ -4254,6 +4254,350 @@ say: 'Выберите спорную тему. Минуту защищайте 
 wr: 'Напишите эссе-рассуждение: тезис, уступка, опровержение, вывод. 150 слов.', wrM: "Should university education be free? Supporters argue that a society benefits when talent, rather than income, decides who studies. This is a compelling point. However generous grants may be, the fear of debt discourages many able students from poorer families. Admittedly, free tuition is expensive, and it could be argued that taxpayers who never attended university should not pay for those who did. Yet this argument, plausible as it sounds, overlooks the fact that everyone relies on doctors, engineers and teachers. No matter how we fund it, education is a shared investment. A reasonable compromise might be to offer free tuition in return for a number of years of work in public service. Such a scheme would not satisfy everyone, but it would link the benefit to a contribution. On balance, the cost of free education, albeit considerable, is lower than the cost of wasted ability.",
 ck: 'Чужой аргумент изложен честно;Уступка не отменяет тезис;Использованы два или три уступительных оборота' });
 
+/* ═════════ Остальные темы курса; письмо в формате экзаменов Cambridge (тексты и задания свои) ═════════ */
+
+B({ u: 'a1-3', t: 'The new flat', aim: 'Рассказать, что где находится в доме', sit: 'Лейла показывает подруге Грейс свою новую квартиру по видеосвязи.',
+d: `Grace|Is there a big kitchen?|Там есть большая кухня?
+Leila|No, there isn't. It's small, but there's a table next to the window.|Нет. Она маленькая, но рядом с окном есть стол.
+Grace|Are there any chairs?|А стулья есть?
+Leila|There are two chairs. And look, there's a cat under the table!|Есть два стула. И смотри, под столом кошка!
+Grace|Is it your cat?|Это твоя кошка?
+Leila|No! There aren't any cats in my contract.|Нет! В моём договоре никаких кошек нет.`,
+c: `Is the kitchen big?|No, it's small|Yes, it's very big;There is no kitchen
+Where is the table?|Next to the window|Under the window;In the bedroom
+Whose cat is it?|We don't know|It is Leila's;It is Grace's`,
+p: `There ___ three books on the table.|are|is;be;has|Несколько предметов: there are.
+There aren't ___ chairs in the room.|any|some;a;no|В отрицании: any.
+___ there a lift in the building?|Is|Are;Has;Does|Вопрос об одном предмете: is there.
+The keys are ___ the box, not on it.|in|on;at;between|Внутри: in.`,
+say: 'Опишите свою комнату за 30 секунд: что есть, чего нет, что где стоит.', sayM: "This is my room. There is a bed next to the window. There are two chairs and a small table. My computer is on the table, and my bag is under it. There isn't a TV. It's a small room, but I like it.",
+wr: 'Напишите подруге о своей квартире: 30–40 слов.', wrM: "Hi Grace! My new flat is great. There is one bedroom and there is a small kitchen. There are two big windows, but there isn't a table yet. There is a park next to the house. Come and see it!",
+ck: 'После there is стоит один предмет, после there are несколько;В отрицании есть any;Предлоги места проверены' });
+
+B({ u: 'a1-6', t: 'The family photo', aim: 'Рассказать о семье и сказать, чьё это', sit: 'Коллега Том рассматривает фотографию на столе у Ирины.',
+d: `Tom|Is this your family?|Это ваша семья?
+Irina|Yes. This is my mother, and that's my brother's wife.|Да. Это моя мама, а это жена моего брата.
+Tom|Has your brother got children?|У вашего брата есть дети?
+Irina|He's got two sons. Their names are Leo and Max.|У него два сына. Их зовут Лео и Макс.
+Tom|And whose dog is it?|А чья это собака?
+Irina|It's my parents' dog. Its name is Lord.|Это собака моих родителей. Её зовут Лорд.`,
+c: `Who is in the photo with Irina's mother?|Her brother's wife|Her sister;Tom's wife
+How many sons has her brother got?|Two|One;Three
+Whose dog is it?|Her parents'|Her brother's;Tom's`,
+p: `This is my ___ car. Her name is Anna.|sister's|sister;sisters;sisters'|Одна сестра: sister's.
+She ___ got a brother.|has|have;is;does|She has got.
+The dog is old. ___ name is Rex.|Its|It's;His's;It|Its без апострофа: «его».
+We love ___ house.|our|us;ours;we|Перед существительным: our.`,
+say: 'Расскажите о трёх членах семьи: кто это, как зовут, что у них есть.', sayM: "I've got a small family. My mother's name is Olga. She's a doctor. I've got one brother. His name is Pavel, and he's got a daughter. Her name is Mia. My parents' house is near the sea, and we love it.",
+wr: 'Опишите семейное фото: 30–40 слов.', wrM: "This is a photo of my family. The tall man is my uncle. His wife's name is Sara. They've got three children. The small boy with the ball is their son. The white cat is my grandmother's. Its name is Snow.",
+ck: "Перед 's стоит тот, кому принадлежит;Its и it's не перепутаны;His о мужчине, her о женщине" });
+
+B({ u: 'a1-7', t: 'These or those?', aim: 'Выбрать и купить одежду', sit: 'Амир выбирает обувь в магазине. Ему помогает продавец.',
+d: `Amir|Excuse me, how much are these shoes?|Простите, сколько стоят эти туфли?
+Assistant|These black shoes are sixty pounds.|Эти чёрные туфли стоят шестьдесят фунтов.
+Amir|Hmm. And those brown shoes near the door?|Хм. А те коричневые, у двери?
+Assistant|Those are forty. What size are you?|Те сорок. Какой у вас размер?
+Amir|Forty-three. And I like that hat too.|Сорок третий. И та шляпа мне тоже нравится.
+Assistant|Sorry, that's my hat!|Извините, это моя шляпа!`,
+c: `Which shoes are cheaper?|The brown ones|The black ones;They cost the same
+Where are the brown shoes?|Near the door|On the table;In a box
+Can Amir buy the hat?|No, it's the assistant's|Yes, it's forty pounds;Yes, it's free`,
+p: `___ trousers are too long.|These|This;That;It|Trousers всегда множественное: these.
+There are three ___ in the shop.|women|womans;womens;woman|Woman, women: форма-исключение.
+I have two red ___.|dresses|dress;dress's;dressies|После -ss добавляем -es.
+Can I see ___ shirt over there?|that|these;those;this here|Один предмет далеко: that.`,
+say: 'Разыграйте покупку: спросите цену, размер и цвет двух вещей.', sayM: "Excuse me, how much is this shirt? And how much are those jeans? They're nice. Have you got these jeans in black? My size is thirty-two. OK, I'd like the jeans, please, but not the shirt. It's expensive.",
+wr: 'Напишите, какую одежду вы носите на работу и дома: 30–40 слов.', wrM: "At work I usually wear black trousers and a white shirt. My shoes are black too. At home I wear old jeans and a big blue T-shirt. These jeans are ten years old, but I love them! I never wear hats.",
+ck: 'This и that с одним предметом, these и those с несколькими;Прилагательные без -s;Trousers и jeans с are' });
+
+B({ u: 'a1-10', t: 'What do you like doing?', aim: 'Говорить об увлечениях и приглашать', sit: 'Нина и Дэн познакомились на курсе английского.',
+d: `Dan|What do you like doing in your free time?|Что ты любишь делать в свободное время?
+Nina|I love dancing. And you?|Обожаю танцевать. А ты?
+Dan|I hate dancing! But I like playing the guitar.|Терпеть не могу танцы! Но люблю играть на гитаре.
+Nina|My brother plays too. You can play with him.|Мой брат тоже играет. Можешь поиграть с ним.
+Dan|I'd like to meet him. Is he good?|Я бы хотел с ним познакомиться. Он хорошо играет?
+Nina|No, but don't tell him!|Нет, но ему не говори!`,
+c: `What does Nina love?|Dancing|Playing the guitar;Running
+Does Dan like dancing?|No, he hates it|Yes, he loves it;Only with Nina
+Who else plays the guitar?|Nina's brother|Nina;Dan's brother`,
+p: `She likes ___ books.|reading|read;reads;to reading|Like + глагол с -ing.
+I'd like ___ tennis today.|to play|playing;play;plays|I'd like + to.
+This is Kate. Do you know ___?|her|she;hers;him|После глагола: her.
+We are going to the park. Come with ___!|us|we;our;ours|После предлога: us.`,
+say: 'Расскажите о трёх занятиях: одно любите, одно нет, одно хотите попробовать.', sayM: "I love cooking. I cook for my friends every weekend, and they like it. I don't like running. It's boring! I'd like to learn the guitar, because my sister plays and I love listening to her.",
+wr: 'Пригласите друга на занятие, которое вы любите: 30–40 слов.', wrM: "Hi Dan! Do you like swimming? I love it! There is a new swimming pool near my house. I go there on Saturday mornings with my sister. Would you like to come with us? Call me!",
+ck: 'После like и love стоит -ing;После would like стоит to;После глагола и предлога me, him, her, us, them' });
+
+B({ u: 'a2-2', t: 'Working from home', aim: 'Говорить о том, что происходит сейчас и временно', sit: 'Сэм звонит Лоре по работе, а у неё дома шумно.',
+d: `Sam|Hi, Laura. Are you working?|Привет, Лора. Ты работаешь?
+Laura|I'm trying to! I usually work in the office, but this week I'm working from home.|Пытаюсь! Обычно я работаю в офисе, но на этой неделе из дома.
+Sam|What's that noise?|Что это за шум?
+Laura|My son is practising the drums. He practises every day.|Мой сын репетирует на барабанах. Он занимается каждый день.
+Sam|Do you want to talk later?|Хочешь, поговорим позже?
+Laura|Yes, please. I'm meeting Anna at five, so call me at six.|Да, пожалуйста. В пять я встречаюсь с Анной, позвони в шесть.`,
+c: `Where does Laura usually work?|In the office|At home;In a music school
+What is her son doing?|Playing the drums|Sleeping;Doing homework
+Why should Sam call at six?|She has a meeting at five|She finishes work at six;Her son goes to bed`,
+p: `Quiet, please! The baby ___.|is sleeping|sleeps;sleep;sleeping|Прямо сейчас: is sleeping.
+I ___ this song. It's my favourite.|love|am loving;loving;loves|Глагол состояния без -ing.
+She usually ___ the bus, but today she's walking.|takes|is taking;take;taking|Обычно: Present Simple.
+What time ___ Tom tonight?|are you meeting|you meet;do you meeting;you are meeting|Договорённость, вопрос с are.`,
+say: 'Посмотрите вокруг и 40 секунд рассказывайте, кто что делает сейчас и чем это отличается от обычного.', sayM: "I'm sitting in a café. A man next to me is reading a newspaper. Two girls are laughing at something on a phone. It's raining outside. I usually study at home, but today my neighbours are painting their flat, so I'm working here.",
+wr: 'Формат A2 Key: ответьте другу, где вы, что делаете и когда сможете встретиться. Не меньше 25 слов.', wrM: "Hi Sam! I'm staying at my aunt's house this week. At the moment I'm helping her in the garden. I'm coming home on Friday. Do you want to meet on Saturday morning? See you soon!",
+ck: 'Сейчас и временно с -ing;Привычки в Present Simple;Know, want, like без -ing' });
+
+B({ u: 'a2-6', t: 'A room with a view', aim: 'Заселиться в отель и решить проблему', sit: 'Карим приехал в отель в Эдинбурге поздно вечером.',
+d: `Karim|Good evening. I've got a booking. The name is Karim Aliev.|Добрый вечер. У меня бронь. Имя: Карим Алиев.
+Receptionist|Yes, a single room for three nights. Can I see your passport?|Да, одноместный номер на три ночи. Можно ваш паспорт?
+Karim|Here you are. Is there a view of the castle?|Вот, пожалуйста. Есть ли вид на замок?
+Receptionist|There's a view of the car park. The castle is behind it.|Есть вид на парковку. Замок за ней.
+Karim|Oh. What time is breakfast?|Ох. Во сколько завтрак?
+Receptionist|From seven to ten, in the restaurant on the first floor.|С семи до десяти, в ресторане на втором этаже.`,
+c: `How long is Karim staying?|Three nights|One night;A week
+What can he see from the room?|The car park|The castle;The sea
+Where is breakfast?|In the restaurant|In his room;At reception`,
+p: `I booked ___ room yesterday. The room is small.|a|the;an;no|Упоминаем впервые: a.
+___ sun is very bright today.|The|A;An;Some|Единственное в своём роде: the.
+Would you like to have ___ after the meeting?|lunch|a lunch;the lunches;an lunch|Приёмы пищи обычно без артикля.
+She lives in ___ Netherlands.|the|a;an;this|Название страны с the: the Netherlands.`,
+say: 'Разыграйте заселение: бронь, вид из окна, завтрак и одна просьба.', sayM: "Good evening. I've got a booking for two nights. The name is Petrova. Is there a lift? My suitcase is heavy. What time is breakfast? Great. And could I have a quiet room, please? The last room was next to the lift.",
+wr: 'Формат A2 Key: напишите в отель, когда приедете, какой нужен номер и о чём просите. Не меньше 25 слов.', wrM: "Dear Sir or Madam, I booked a single room for Friday night. My flight arrives late, so I will be at the hotel at about 11 p.m. Could I have a room with a view of the park? Thank you, Karim Aliev",
+ck: 'Первый раз a, потом the;Страны и приёмы пищи без артикля;Просьба вежливая: could I' });
+
+B({ u: 'a2-8', t: 'Whose turn is it?', aim: 'Договориться о домашних делах', sit: 'Соседи по квартире Юлия и Марк обсуждают уборку.',
+d: `Julia|The kitchen looks terrible, Mark.|Марк, кухня выглядит ужасно.
+Mark|I washed the dishes quickly this morning.|Я утром быстро помыл посуду.
+Julia|Quickly, yes. But not well!|Быстро, да. Но не хорошо!
+Mark|I work hard all day, Julia.|Я весь день много работаю, Юля.
+Julia|So do I. Let's do it together. You clean the floor and I'll cook.|Я тоже. Давай сделаем вместе. Ты моешь пол, а я готовлю.
+Mark|Deal. Something smells good already!|Договорились. Уже чем-то вкусно пахнет!`,
+c: `How did Mark wash the dishes?|Quickly but badly|Slowly and well;He didn't wash them
+What will Julia do?|Cook|Clean the floor;Go to work
+Do they agree in the end?|Yes, they share the work|No, Mark leaves;No, Julia does everything`,
+p: `He drives very ___.|carefully|careful;care;carefuly|Как водит: наречие на -ly.
+This soup tastes ___.|good|well;goodly;better than|После taste прилагательное.
+She speaks German ___.|well|good;goodly;nice|Good, наречие well.
+I'm tired because I worked ___ today.|hard|hardly;harder than;hardy|Усердно: hard.`,
+say: 'Расскажите, какие домашние дела вы делаете хорошо, быстро или плохо.', sayM: "I cook well, and I do it quite quickly. I clean the bathroom carefully, because my sister always checks. But I iron really badly! My shirts never look good. So my brother irons, and I happily take out the rubbish.",
+wr: 'Формат A2 Key, рассказ: как вы готовили дом к приходу гостей. Не меньше 35 слов.', wrM: "Last Saturday my parents came to visit. I got up early and cleaned the flat quickly. Then I cooked dinner carefully, but I forgot about the cake. It looked black and smelled awful! Luckily, my mother laughed and we ate ice cream.",
+ck: 'Действие описано наречием;После look, smell, feel стоит прилагательное;Hard и hardly не перепутаны' });
+
+B({ u: 'a2-10', t: 'Lost in the forest', aim: 'Рассказать о происшествии на природе', sit: 'Полина и Олег заблудились в лесу. Начинает темнеть.',
+d: `Polina|Can you see anything?|Ты что-нибудь видишь?
+Oleg|Nothing. There are trees everywhere.|Ничего. Повсюду деревья.
+Polina|Shh! There's something behind that tree.|Тсс! За тем деревом что-то есть.
+Oleg|Is anybody there?|Есть здесь кто-нибудь?
+Polina|Nobody is answering. Oh, it's only a fox!|Никто не отвечает. Ой, это просто лиса!
+Oleg|Great. Maybe the fox knows somewhere warm.|Отлично. Может, лиса знает какое-нибудь тёплое место.`,
+c: `What can Oleg see at first?|Only trees|A river;A house
+What is behind the tree?|A fox|A man;A bear
+Does anybody answer Oleg?|No, nobody|Yes, a woman;Yes, Polina's friend`,
+p: `I didn't see ___ in the lake.|anything|nothing;something;everything is|Одно отрицание: didn't + anything.
+Everybody ___ here now.|is|are;be;were|Everybody требует единственного числа.
+There is ___ in the car. It's empty.|nobody|anybody;somebody;everybody|Nobody само отрицает.
+Let's go ___.|somewhere quiet|quiet somewhere;somewhere quietly;anywhere's quiet|Прилагательное после somewhere.`,
+say: 'Расскажите историю на природе: где были, что увидели или услышали, чем закончилось.', sayM: "Last summer we slept near a lake. At night I heard something strange outside the tent. Everybody woke up, but nobody wanted to look. In the end I opened the tent, and there was nothing there, only a duck eating our bread!",
+wr: 'Формат A2 Key, рассказ: странный звук в лесу. Не меньше 35 слов.', wrM: "Anna was walking in the forest when she heard something. She looked around, but there was nobody there. She was afraid and walked fast. Suddenly a small dog ran to her. Somebody lost it, she thought. She took it home and found its owner.",
+ck: 'Только одно отрицание в предложении;Everybody и nobody с is;Something strange: прилагательное после' });
+
+B({ u: 'b1-6', t: 'Where does the money go?', aim: 'Говорить о том, что давно длится, и о результате', sit: 'Рита и её друг Джейк обсуждают деньги за кофе.',
+d: `Jake|You look tired. Have you been working late?|Выглядишь усталой. Ты допоздна работала?
+Rita|No, I've been doing my budget. I've been saving for a car since March.|Нет, я занималась бюджетом. С марта коплю на машину.
+Jake|And how much have you saved?|И сколько уже накопила?
+Rita|Two hundred pounds. I've been trying to understand where my money goes.|Двести фунтов. Пытаюсь понять, куда уходят мои деньги.
+Jake|How many coffees have you bought this week?|Сколько раз ты купила кофе на этой неделе?
+Rita|Eleven. Oh. I think I've just found the car.|Одиннадцать. О. Кажется, я только что нашла свою машину.`,
+c: `What has Rita been doing?|Checking her spending|Working late;Buying a car
+How long has she been saving?|Since March|For a week;For two years
+What does she realise?|She spends a lot on coffee|She has lost her money;Cars are cheap`,
+p: `I ___ for the bus for forty minutes!|have been waiting|am waiting;wait;have waiting|Длится до сих пор: have been waiting.
+She ___ three books this month.|has read|has been reading;is reading;reads|Есть количество: простая форма.
+We ___ each other since school.|have known|have been knowing;know;are knowing|Know не ставим в -ing.
+Your hands are dirty. What ___?|have you been doing|you have done been;are you been doing;did you been|След недавнего процесса.`,
+say: 'Расскажите, на что вы копите или чему учитесь: как давно и что уже получилось.', sayM: "I've been learning English for about two years. I've been using an app every morning, and recently I've been watching films without subtitles. So far I've learned around a thousand words, and I've had two real conversations. I haven't been abroad yet, but I've been saving for a trip since January.",
+wr: 'Формат B1 Preliminary, письмо другу: на что вы копите, как давно и что посоветуете. Около 100 слов.', wrM: "Hi Jake, Thanks for your email. You asked how I save money. Well, I've been putting aside fifty pounds a month since last spring, because I want to visit Japan. I've already saved about six hundred, so I'm quite proud of myself! I've been cooking at home instead of eating out, and I've sold some old clothes online. It hasn't always been easy. Last month I bought a jacket that I didn't really need. My advice is to write down everything you spend. You'll be surprised! What about you? Have you been saving for anything special? Write soon, Rita",
+ck: 'Процесс до сих пор: have been + -ing;Число или результат: простой Perfect;For со сроком, since с началом' });
+
+B({ u: 'b1-8', t: 'Doctor, I eat almost nothing', aim: 'Обсудить привычки и количество', sit: 'Павел пришёл к диетологу Хелен Росс.',
+d: `Helen|How much sugar do you eat?|Сколько сахара вы едите?
+Pavel|Very little. Just a few biscuits.|Очень мало. Всего несколько печений.
+Helen|A few a day or a few a week?|Несколько в день или в неделю?
+Pavel|A few an hour. But I drink a lot of water!|Несколько в час. Зато я пью много воды!
+Helen|Do you prefer running or swimming?|Что вы предпочитаете: бег или плавание?
+Pavel|Neither. Both make me hungry.|Ни то ни другое. От обоих хочется есть.`,
+c: `How many biscuits does Pavel eat?|Several every hour|None;Several a week
+Which sport does he like?|Neither running nor swimming|Both running and swimming;Only swimming
+Why doesn't he like sport?|It makes him hungry|It is expensive;He has no time`,
+p: `Hurry up! We have very ___ time.|little|few;a few;many|Time неисчисляемое, не хватает: little.
+I have ___ good friends, so I'm never lonely.|a few|few;a little;little|Есть несколько: a few.
+___ of my parents smokes. They both hate it.|Neither|Both;Either are;None are|Ни один из двух: neither.
+You can have ___ tea or coffee.|either|neither;both;nor|Either … or.`,
+say: 'Расскажите о своих привычках: чего у вас много, мало и что вы хотите изменить.', sayM: "I sleep about seven hours, so I get enough rest. I eat a lot of vegetables but very little fish, because neither my husband nor my son likes it. I only have a few minutes for exercise in the morning. Most of my friends go to the gym, but I'd rather walk. Both walking and cycling are free!",
+wr: 'Формат B1 Preliminary, статья «Маленькие шаги к здоровью». Около 100 слов.', wrM: "Small steps to better health. Most of us know what is good for us, but few people actually do it. We say we have little time. Is that really true? You don't need a gym or an expensive diet. Start with a few simple changes. First, walk for ten minutes after lunch. Second, drink a glass of water before every coffee. Neither of these costs anything, and both work. Personally, I began with the stairs. At first I hated them, but after a month I had much more energy. So choose either a morning walk or an evening one, and begin today. What will your first step be?",
+ck: 'Few с исчисляемыми, little с неисчисляемыми;A few и a little значат «есть»;Neither с глаголом в утверждении' });
+
+B({ u: 'b1-9', t: 'Such a good friend', aim: 'Описывать людей и чувства', sit: 'Эмма жалуется сестре Кейт на лучшую подругу.',
+d: `Emma|I'm so angry with Sophie that I can't sleep.|Я так злюсь на Софи, что не могу спать.
+Kate|But she's such a kind person! What happened?|Но она такой добрый человек! Что случилось?
+Emma|She forgot my birthday.|Она забыла про мой день рождения.
+Kate|Were you worried about something else too?|А тебя ещё что-то тревожило?
+Emma|Well, maybe I'm a bit jealous of her new friends.|Ну, может, я немного ревную к её новым друзьям.
+Kate|Emma, your birthday is tomorrow.|Эмма, твой день рождения завтра.`,
+c: `Why is Emma angry?|She thinks Sophie forgot her birthday|Sophie was rude;Sophie is jealous
+How does she feel about Sophie's new friends?|Jealous|Proud;Excited
+What is the truth?|Her birthday hasn't come yet|Sophie sent a card;Kate forgot too`,
+p: `It was ___ a boring party that we left early.|such|so;very;too|Перед a + существительное: such.
+He is afraid ___ dogs.|of|from;about;with|Afraid of.
+She was ___ tired that she fell asleep.|so|such;such a;too much|Перед прилагательным: so.
+My brother is married ___ a dentist.|to|with;on;for|Married to.`,
+say: 'Опишите человека, которым вы гордитесь: какой он и почему.', sayM: "I'm really proud of my grandmother. She's such a brave woman! When she was sixty, she learned to drive. She was so nervous that she failed the test twice, but she didn't give up. Now she's famous for her long trips. I'm similar to her in one way: I get excited about new places too.",
+wr: 'Формат B1 Preliminary, рассказ. Начните так: «I was so nervous that I forgot her name». Около 100 слов.', wrM: "I was so nervous that I forgot her name. We were standing in front of two hundred people, and I had to introduce our new teacher. It was such a simple job! My face went red. I looked at her, and she looked at me. Then she smiled, took the microphone and said, \"Good morning. He's too polite to say it, but I'm Mrs Brown.\" Everybody laughed. I was angry with myself, but she was so kind about it that I soon felt better. Later she told me that she had once forgotten her own name at a job interview. We have been friends ever since.",
+ck: 'So с прилагательным, such с существительным;Предлог после прилагательного проверен;Чувство объяснено причиной' });
+
+B({ u: 'b1-10', t: 'They made me do it', aim: 'Говорить о разрешениях, просьбах и требованиях', sit: 'Алекс рассказывает Мие, почему уходит с юридического факультета.',
+d: `Mia|Did your parents make you study law?|Это родители заставили тебя учиться на юриста?
+Alex|Not exactly. They wanted me to be a lawyer, and I let them decide.|Не совсем. Они хотели, чтобы я стал юристом, и я позволил им решить.
+Mia|And what do you want to do?|А чем хочешь заниматься ты?
+Alex|Cook. My teacher encouraged me to enter a competition, and I won.|Готовить. Учитель уговорил меня участвовать в конкурсе, и я победил.
+Mia|Have you told your parents?|Ты сказал родителям?
+Alex|I'm going to let the food talk first. Can you help me carry this cake?|Сначала пусть за меня скажет еда. Поможешь донести торт?`,
+c: `Who chose law for Alex?|His parents|His teacher;Alex himself
+What did the teacher do?|Encouraged him to compete|Made him leave;Told his parents
+How will Alex give his parents the news?|With the help of food|By letter;He won't tell them`,
+p: `My boss made me ___ the report again.|write|to write;writing;wrote|Make + глагол без to.
+I want you ___ to me.|to listen|listen;listening;that listen|Want + кого + to.
+Our teacher doesn't let us ___ phones.|use|to use;using;used|Let + глагол без to.
+I was made ___ for an hour.|to wait|wait;waiting;waited|В пассиве made to.`,
+say: 'Расскажите, что вам в детстве разрешали, запрещали и что заставляли делать.', sayM: "When I was a child, my parents let me play outside until nine. They made me do my homework first, though. My grandmother taught me to swim, and she always encouraged me to try new things. They didn't allow me to have a dog. Now I have three, and nobody can make me give them away!",
+wr: 'Формат B1 Preliminary, письмо: друг не знает, какой курс выбрать. Дайте совет. Около 100 слов.', wrM: "Hi Alex, I was happy to get your email. So your parents want you to study law, but you'd like to be a chef. That's a difficult situation! First of all, don't let other people decide for you. It's your life. But I'd also advise you to talk to your parents calmly. Ask them to listen for ten minutes, and tell them about your plans and the competition. You could invite them to dinner and let them taste your food! If they still say no, ask your teacher to help you. My parents didn't allow me to study music at first, but later they changed their minds. Good luck! Mia",
+ck: 'После make и let нет to;I want you to, а не I want that you;После ask, tell, allow стоит to' });
+
+B({ u: 'b2-4', t: 'The people who stayed', aim: 'Уточнять, о ком и о чём речь', sit: 'Журналистка Дана берёт интервью у Виктора, который открыл в посёлке общественное кафе.',
+d: `Dana|This is the building where the factory used to be, isn't it?|Это ведь здание, где раньше была фабрика?
+Victor|Yes. My father, who worked here for thirty years, still has the key.|Да. У моего отца, который проработал здесь тридцать лет, до сих пор есть ключ.
+Dana|Who are the people that come to the café?|Кто те люди, которые приходят в кафе?
+Victor|Mostly neighbours whose children have moved away.|В основном соседи, чьи дети уехали.
+Dana|And everything is free, which must be expensive.|И всё бесплатно, что наверняка дорого обходится.
+Victor|People pay what they can. The soup we sell on Fridays covers the rent.|Люди платят, сколько могут. Суп, который мы продаём по пятницам, покрывает аренду.`,
+c: `What was the building before?|A factory|A school;A restaurant
+Who are the main visitors?|People whose children have left|Tourists;Factory managers
+How is the rent paid?|By selling soup|By the government;By Victor's father`,
+p: `My sister, ___ lives in Oslo, is a vet.|who|that;which;whose|После запятой нельзя that.
+That's the man ___ car was stolen.|whose|who's;who;which|Чей: whose.
+He passed every exam, ___ surprised everyone.|which|that;what;who|Ко всей фразе: which.
+The town ___ I grew up is tiny.|where|which;that;whose|Место: where = in which.`,
+say: 'Расскажите о человеке, который изменил ваш район или город, добавляя уточнения.', sayM: "There's a woman in my street who planted over two hundred trees. Her garden, which used to be a car park, is now open to everyone. Children whose parents work late go there after school. The council, which had ignored the place for years, finally gave her an award. She's someone I really look up to.",
+wr: 'Формат B2 First, статья «A place that brings people together». 140–190 слов.', wrM: "A place that brings people together. If you walk down Mill Street on a Friday evening, you will notice a building whose windows are always bright. It used to be a factory. Today it is a café where nobody eats alone. The idea came from Victor, a local man who had grown tired of seeing his neighbours only at funerals. He borrowed twelve chairs, made a pot of soup and opened the door. Forty people came, which surprised him more than anyone. What makes the place special? First, visitors pay what they can afford, which means that students and pensioners sit at the same table. Second, everyone helps. The woman who washes the dishes might be a retired judge, and the boy that serves your tea may be her grandson. Of course, a bowl of soup cannot solve every problem. However, it gives people a reason to talk, and that is something no app has managed to do. Why not look for an empty building in your own street?",
+ck: 'Дополнительная информация в запятых и без that;Whose вместо «чей»;Which относится к предмету или ко всей фразе' });
+
+B({ u: 'b2-6', t: 'By this time next year', aim: 'Описывать планы и прогнозы для бизнеса', sit: 'Основательница стартапа Зара отвечает на вопросы инвестора мистера Коула.',
+d: `Mr Cole|Where will the company be in a year?|Где компания будет через год?
+Zara|By next December we'll have opened three more shops.|К следующему декабрю мы откроем ещё три магазина.
+Mr Cole|And will you be making a profit?|И вы уже будете получать прибыль?
+Zara|Not yet. We'll still be investing in delivery.|Ещё нет. Мы всё ещё будем вкладываться в доставку.
+Mr Cole|By the time you make money, I'll have retired.|К тому времени как вы начнёте зарабатывать, я уже выйду на пенсию.
+Zara|Then you'll be needing something to do. Join us!|Тогда вам понадобится занятие. Присоединяйтесь к нам!`,
+c: `What will happen by next December?|Three more shops will have opened|The company will be sold;Zara will have retired
+Will the company be profitable in a year?|No, it will still be investing|Yes, very;It already is
+How does Zara react to his joke?|She invites him to work with her|She gets angry;She ends the meeting`,
+p: `This time tomorrow I ___ over the Alps.|will be flying|will have flown;fly;am flown|В процессе в тот момент.
+By Friday they ___ the report.|will have finished|will be finishing;finish;are finishing|К сроку завершится: by.
+By the time you ___, we'll have eaten.|arrive|will arrive;will have arrived;arrived|После by the time Present Simple.
+___ the meeting room this afternoon?|Will you be using|Will you have used been;Are you use;Do you using|Вежливый вопрос о планах.`,
+say: 'Опишите себя через пять лет: что уже сделаете к тому времени и чем будете заниматься.', sayM: "Five years from now I'll probably be living in another city. By then I'll have finished my degree and I'll have worked for at least two companies. I hope I'll be running my own small team. I won't have bought a house yet, but I'll be saving for one. And by the time I turn forty, I'll have seen every continent.",
+wr: 'Формат B2 First, отчёт для руководителя: планы открытия нового магазина. 140–190 слов.', wrM: "Introduction. The aim of this report is to outline the plans for our new shop in Leeds and to make recommendations. Progress so far. A suitable building has been found close to the station. By the end of May we will have signed the contract, and by August the repairs will have been completed. Staff. During June we will be interviewing candidates. We expect to hire eight people, half of whom will be working part-time. Possible problems. Two competitors will be opening shops in the same area this autumn. In addition, delivery costs are likely to increase, which could reduce our profit in the first year. Recommendations. I would recommend opening in September, before our competitors do. I also suggest offering a discount to students, since the university will have started its new term by then. Conclusion. Although there are certain risks, the location is excellent. If these suggestions are followed, the shop will have covered its costs within eighteen months.",
+ck: 'К сроку: will have + III;В указанный момент: will be + -ing;После by the time нет will' });
+
+B({ u: 'b2-9', t: 'Sources say', aim: 'Передавать неподтверждённую информацию', sit: 'В редакции журналист Ник и редактор Фатима проверяют новость о министре.',
+d: `Nick|The minister is said to have resigned.|Говорят, министр подал в отставку.
+Fatima|Said by whom?|Кто говорит?
+Nick|It's believed that he left the building at midnight.|Считается, что он покинул здание в полночь.
+Fatima|He's supposed to be speaking on television right now.|Он сейчас должен выступать по телевизору.
+Nick|He is. He's announcing a new library.|Он и выступает. Объявляет об открытии библиотеки.
+Fatima|Then nobody has resigned. Next time, call someone.|Значит, никто не ушёл. В следующий раз позвони кому-нибудь.`,
+c: `What does Nick think has happened?|The minister has resigned|The minister has been arrested;A library has closed
+What is the minister actually doing?|Speaking on television|Leaving the country;Sleeping
+What is Fatima's advice?|Check the facts|Publish quickly;Stop working`,
+p: `She is believed ___ the country last night.|to have left|to leave;that left;leaving|О прошлом: to have + III.
+___ is said that the law will change.|It|He;There;This one|Безлично: it is said that.
+The suspects are thought to ___ in Spain now.|be hiding|have hidden been;hiding;hid|Сейчас в процессе: to be + -ing.
+You were ___ to call me at nine!|supposed|suppose;supposing;said|Был должен: supposed to.`,
+say: 'Перескажите слух или новость так, чтобы было ясно: это не подтверждено.', sayM: "The old cinema in our town is said to have been sold. It's believed that the new owner is a hotel company, and they are thought to be planning a car park. The mayor was supposed to answer questions yesterday, but he didn't come. Nothing has been confirmed, so I'd wait before signing any petitions.",
+wr: 'Формат B2 First, эссе «Should news websites publish unconfirmed stories?». 140–190 слов.', wrM: "Nowadays news travels faster than facts. Many websites publish stories which begin with the words \"it is reported that\", although nobody knows who reported it. Is this acceptable? On the one hand, speed matters. When there is a fire or an earthquake, people need information at once, even if some details are missing. Moreover, readers are generally thought to understand that early reports may change. On the other hand, a false story can destroy a reputation. A politician who is alleged to have taken a bribe may lose his career before a court has seen any evidence. Corrections, which are usually published later in small print, are rarely noticed. In addition, each mistake makes people trust journalists less. In my view, websites should be allowed to publish unconfirmed stories only when public safety is involved, and they should state clearly what is not yet known. In all other cases, being right is more important than being first. News that is believed to be true is simply not good enough.",
+ck: 'He is said to или it is said that;О прошлом to have + III;Источник сомнений назван' });
+
+B({ u: 'b2-10', t: 'A beautiful old something', aim: 'Описывать предметы искусства и спорить о вкусах', sit: 'Супруги Грета и Поль выбирают картину на аукционе.',
+d: `Greta|Look at that lovely old Dutch painting!|Посмотри на ту чудесную старинную голландскую картину!
+Paul|It's twice as expensive as our car.|Она вдвое дороже нашей машины.
+Greta|The longer I look at it, the more I like it.|Чем дольше я на неё смотрю, тем больше она мне нравится.
+Paul|The longer you look, the higher the price gets.|Чем дольше ты смотришь, тем выше становится цена.
+Greta|Are you bored?|Тебе скучно?
+Paul|No, I'm terrified. Please put your hand down.|Нет, мне страшно. Пожалуйста, опусти руку.`,
+c: `How much is the painting?|Twice the price of their car|Half the price of their car;The same as their car
+How does Greta's opinion change?|She likes it more and more|She gets bored;She stops liking it
+Why does Paul want her to put her hand down?|She might accidentally buy it|She is blocking the view;She is tired`,
+p: `The ___ you practise, the better you play.|more|most;much;more than|The + сравнительная степень.
+We bought a ___ table.|small round wooden|wooden round small;round wooden small;wooden small round|Размер, форма, материал.
+The film was so ___ that I fell asleep.|boring|bored;bore;boredom|Вызывает чувство: -ing.
+This hall is three times as big ___ the old one.|as|than;like;that|Three times as … as.`,
+say: 'Опишите вещь, которая вам дорога: вид, возраст, происхождение и почему она нравится всё больше.', sayM: "I've got a small old wooden box from Georgia. It belonged to my grandfather. At first I found it rather ugly, but the older I get, the more I love it. It's about half as big as a book, and it smells of tobacco. My daughter is fascinated by it, so one day it'll be hers.",
+wr: 'Формат B2 First, рецензия на фильм, книгу или выставку. 140–190 слов.', wrM: "Last weekend I visited \"Hidden Rooms\", an exhibition of photographs at the City Gallery. I had expected something rather dull, but the longer I stayed, the more fascinated I became. The artist, Ines Moreau, spent six years photographing empty houses. Her pictures show huge old stone kitchens, narrow dark corridors and, in one case, a tiny blue wooden chair standing alone in the snow. There are no people anywhere, yet you can feel them in every room. What impressed me most was the light, which seems to become warmer and warmer as you walk through the gallery. My only criticism concerns the information. The texts on the walls are twice as long as they need to be, and some of them are frankly confusing. I would have preferred to read less and look more. Nevertheless, I would strongly recommend this exhibition to anyone who enjoys quiet, thoughtful art. Go early in the morning. The fewer people there are, the stronger the effect.",
+ck: 'The more, the better: the дважды;Порядок прилагательных проверен;Bored о человеке, boring о предмете' });
+
+B({ u: 'c1-6', t: 'You needn\'t have worried', aim: 'Различать оттенки обязанности и вероятности', sit: 'Экономист Рут и её помощник Адам готовятся к заседанию по процентной ставке.',
+d: `Adam|I've printed all four hundred pages.|Я распечатал все четыреста страниц.
+Ruth|You needn't have done that. The committee is to receive them by email.|Зря вы это сделали. Комитет должен получить их по почте.
+Adam|Ah. Is the rate likely to rise?|А. Ставка, вероятно, вырастет?
+Ruth|It's bound to. The governor is about to announce it.|Наверняка. Глава банка вот-вот это объявит.
+Adam|And if it were to stay the same?|А если бы она осталась прежней?
+Ruth|Then we might as well use your four hundred pages to light a fire.|Тогда можно было бы вашими листами разжечь камин.`,
+c: `Was printing the pages necessary?|No, it was a waste of effort|Yes, it was required;It hasn't been done
+How sure is Ruth that the rate will rise?|Almost certain|Doubtful;Completely unsure
+When will the announcement come?|Very soon|Next year;It has already been made`,
+p: `You ___ have cooked. I've already eaten.|needn't|mustn't;couldn't;hadn't|Сделал зря: needn't have.
+With so little training, he is ___ to make mistakes.|bound|about it;certainly;probable|Наверняка: bound to.
+Hurry! The train is ___ to leave.|about|likely as;due for;near|Вот-вот: about to.
+There's no bus until ten, so we ___ as well walk.|might|must;should;ought|Почему бы и не: might as well.`,
+say: 'Дайте прогноз для экономики или своей отрасли, различая «наверняка», «вероятно» и «маловероятно».', sayM: "In my field, translation, prices are bound to fall, since simple texts can now be handled by software. Demand for legal and literary work, on the other hand, is unlikely to disappear. If the technology were to improve dramatically, we might all have to retrain. That said, people needn't have panicked five years ago, and they needn't panic now. We might as well learn to use the new tools.",
+wr: 'Формат C1 Advanced, эссе: чему отдать бюджет города, транспорту или жилью? 220–260 слов.', wrM: "City councils are rarely able to fund everything they would like to, and choosing between transport and housing is one of the hardest decisions they face. This essay considers both options and argues that transport should come first. The case for housing is powerful. Rents in many cities have risen far faster than wages, and young families are being pushed to the outskirts. If the council were to build a thousand affordable homes, the lives of those families would change overnight. Yet a thousand homes will not meet the demand of a growing city, and the money can only be spent once. Investment in transport, by contrast, is bound to affect far more people. A reliable tram line turns a remote suburb into a realistic place to live, and it is therefore likely to ease the pressure on rents as well. It also reduces pollution and allows those who cannot drive to reach work, hospitals and schools. Admittedly, such projects are slow, and they are unlikely to win many votes before the next election. Critics may add that residents of the centre did not need to be consulted about lines they will never use. This, however, misses the point: a city works only when all of its districts are connected. On balance, although neither option should be abandoned entirely, I am convinced that transport offers the greater return. A council that builds homes without building connections might as well build them on an island.",
+ck: "Needn't have done отличается от didn't need to;Степень уверенности передана точно;В эссе сравнение ведёт к ясному выводу" });
+
+B({ u: 'c1-7', t: 'The ball is in your court', aim: 'Уместно использовать идиомы и вовремя от них отказываться', sit: 'Менеджер Хлоя просматривает письмо, которое стажёр Бруно написал клиенту.',
+d: `Chloe|"Let's get the ball rolling before we get cold feet." Bruno, this is a bank.|«Давайте сдвинем дело с мёртвой точки, пока не струсили». Бруно, это банк.
+Bruno|Too informal?|Слишком неформально?
+Chloe|Just a touch. One idiom is fine. Six is a circus.|Самую малость. Одна идиома нормально. Шесть уже цирк.
+Bruno|So how do I say that we didn't cut corners?|А как сказать, что мы не халтурили?
+Chloe|"All the checks were completed in full."|«Все проверки выполнены в полном объёме».
+Bruno|Got it. I'll rewrite it, and then the ball is in your court.|Понял. Я перепишу, а дальше дело за вами.`,
+c: `What is wrong with the email?|The style doesn't suit the reader|It contains false facts;It is too short
+What does Chloe think of idioms?|Fine in small numbers|Always wrong;The more, the better
+What will happen after Bruno rewrites it?|Chloe will decide what to do|The bank will reply;Bruno will send it himself`,
+p: `We've done our part. Now the ball is in ___ court.|your|the;a;your own's|Слова в идиоме закреплены.
+Losing that job was a blessing in ___.|disguise|surprise;secret;costume|A blessing in disguise.
+The builders cut ___, and the roof leaks.|corners|costs;angles;edges|Халтурить: cut corners.
+It's late. Let's ___ it a day.|call|name;say;make|Call it a day.`,
+say: 'Расскажите о рабочем проекте другу с двумя идиомами, а потом то же самое директору без них.', sayM: "To a friend: Honestly, it was up in the air for weeks. Then our main client left, which turned out to be a blessing in disguise, because we finally had time to fix everything. To the director: The project was delayed for several weeks. The loss of our main client allowed us to complete a number of essential improvements, and we are now ready to launch.",
+wr: 'Формат C1 Advanced, предложение (proposal) для руководства: как улучшить общение в компании. 220–260 слов.', wrM: "Introduction. The purpose of this proposal is to describe the current problems with internal communication and to recommend practical ways of solving them. It is based on interviews with thirty members of staff. Current situation. Most employees feel that they receive too many messages and too little information. On average, each person spends almost two hours a day reading emails, many of which are not relevant to them. Important decisions, meanwhile, are often shared informally, so those who work from home hear about them last. Several colleagues also mentioned that long meetings end without a clear result. Recommendations. First, I would suggest replacing general emails with a single weekly summary. This would take one person about an hour to prepare and would save the whole company several hundred hours a month. Second, every meeting should have a written agenda and finish with a list of agreed actions. If there is no agenda, there should be no meeting. Finally, managers could be offered a short training course in giving clear instructions, since misunderstandings at this level tend to be the most expensive. Expected benefits. These measures require very little investment. They would reduce stress, include remote staff more fully and allow people to concentrate on their actual work. Conclusion. The company has grown quickly, and its habits have not kept pace. I believe that the changes outlined above would make a noticeable difference within three months, and I would be happy to lead a trial in my own department.",
+ck: 'Идиома не изменена по словам;В официальном тексте идиом нет;Предложение разделено на части с выводом' });
+
+B({ u: 'c1-9', t: 'Read before you sign', aim: 'Понимать условия договора и обсуждать их', sit: 'Арендатор Самир читает договор вместе с юристом мисс Грант.',
+d: `Samir|"The tenant shall not sublet the property." So I can't rent out the spare room?|«Арендатор не вправе сдавать помещение в субаренду». То есть вторую комнату сдать нельзя?
+Ms Grant|Not while this clause stays in. We can ask for "without written consent".|Нет, пока этот пункт остаётся. Можно попросить добавить «без письменного согласия».
+Samir|And "either party may terminate the agreement"?|А «любая из сторон вправе расторгнуть договор»?
+Ms Grant|May means a right. Shall means a duty.|May означает право, shall означает обязанность.
+Samir|What happens in the event of a breach?|Что будет в случае нарушения?
+Ms Grant|You'd be liable for damages. So read page nine twice.|Вы будете обязаны возместить ущерб. Так что девятую страницу прочтите дважды.`,
+c: `What does the first clause forbid?|Renting the property to someone else|Painting the walls;Ending the contract
+What does "may" express in a contract?|A right|A duty;A prediction
+What change does Ms Grant suggest?|Allowing it with written permission|Removing page nine;Lowering the rent`,
+p: `The Supplier ___ deliver the goods within ten days.|shall|may be;is;would have|Обязанность стороны: shall.
+The tenant must comply ___ the terms.|with|to;by;for|Comply with.
+You may use the garden, ___ that you keep it tidy.|provided|although;in the event;unless|При условии, что: provided that.
+In the ___ of fire, leave the building.|event|case that;situation;moment|In the event of + существительное.`,
+say: 'Объясните простыми словами три пункта договора: обязанность, право и условие.', sayM: "Let me put this in plain English. \"The client shall pay within thirty days\" means you have to pay within a month. \"Either party may terminate\" means that you or they can end the contract, but nobody has to. And \"provided that notice is given in writing\" means a phone call isn't enough. Send a letter or an email, and keep a copy.",
+wr: 'Формат C1 Advanced, официальное письмо: компания нарушила условия договора. 220–260 слов.', wrM: "Dear Ms Holt, I am writing with regard to the service agreement signed by our companies on 3 March, under which your team is responsible for the maintenance of our office equipment. Under clause 4, repairs are to be completed within two working days of a request. However, three of our last five requests took more than a week. The most serious case occurred on 12 May, when our main printer was out of order for nine days. As a result, we were obliged to use an external printing company at a cost of £640. Copies of the invoices are attached. We appreciate that delays can occasionally be unavoidable. Nevertheless, at no point were we informed of the reasons or offered a replacement, although the agreement states that we are entitled to one. In view of this, I would ask you to take the following steps. First, we request compensation for the full amount mentioned above. Second, we would like written confirmation that future repairs will be carried out within the agreed period. Finally, I suggest that we arrange a meeting to discuss how such situations might be prevented. We have valued our cooperation over the past two years and would prefer to resolve the matter amicably. Should we not receive a reply by 15 June, however, we will have no choice but to consider terminating the agreement. I look forward to hearing from you. Yours sincerely, Samir Haddad",
+ck: 'Shall об обязанности, may о праве;Предлоги после comply, liable, entitled проверены;Претензия спокойная и опирается на пункт договора' });
+
 if (typeof module !== 'undefined') module.exports = { BOOK };
 </script>
 <script>
